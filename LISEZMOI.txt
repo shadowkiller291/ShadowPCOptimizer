@@ -1,0 +1,2 @@
+Shadow PC Optimizer 0.3.0
+Extraire tous les fichiers dans un dossier accessible en ecriture. Lancer Lancer.cmd. Verification automatique des releases stables avant elevation; installation apres confirmation. SHA256 verifie l'integrite, pas la signature de l'auteur. Les sauvegardes locales de services restent dans LOCALAPPDATA. Pour restaurer le programme, fermer celui-ci et copier les fichiers de previous-version dans le dossier principal. Ne pas installer de release non approuvee.
